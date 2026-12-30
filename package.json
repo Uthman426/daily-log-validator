@@ -1,0 +1,13 @@
+{
+  "name": "daily-log-validator",
+  "version": "1.0.0",
+  "description": "Checks a daily-log entry for a valid date, a non-empty activity and a next step.",
+  "type": "commonjs",
+  "private": true,
+  "bin": { "validate-log": "src/cli.js" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
